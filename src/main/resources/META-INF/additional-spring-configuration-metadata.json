@@ -1,0 +1,160 @@
+{
+  "properties": [
+    {
+      "name": "app.security.cors.allow-credentials",
+      "type": "java.lang.Boolean",
+      "description": "Whether CORS requests can include credentials like cookies or HTTP authentication.",
+      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties",
+      "defaultValue": false
+    },
+    {
+      "name": "app.security.cors.allow-private-network",
+      "type": "java.lang.Boolean",
+      "description": "Whether requests from private networks are allowed (for PNA preflight).",
+      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties",
+      "defaultValue": false
+    },
+    {
+      "name": "app.security.cors.allowed-headers",
+      "type": "java.util.List<java.lang.String>",
+      "description": "Headers clients are allowed to send in cross-origin requests.",
+      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties",
+      "defaultValue": [
+        "Authorization",
+        "Content-Type",
+        "Accept"
+      ]
+    },
+    {
+      "name": "app.security.cors.allowed-methods",
+      "type": "java.util.List<java.lang.String>",
+      "description": "HTTP methods permitted for CORS requests.",
+      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties",
+      "defaultValue": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE"
+      ]
+    },
+    {
+      "name": "app.security.cors.allowed-origins",
+      "type": "java.util.List<java.lang.String>",
+      "description": "List of allowed origins for CORS requests.",
+      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties"
+    },
+    {
+      "name": "app.security.cors.enabled",
+      "type": "java.lang.Boolean",
+      "description": "Whether CORS configuration is enabled.",
+      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "app.security.cors.exposed-headers",
+      "type": "java.util.List<java.lang.String>",
+      "description": "Headers the browser is allowed to read from cross-origin responses.",
+      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties"
+    },
+    {
+      "name": "app.security.cors.max-age",
+      "type": "java.time.Duration",
+      "description": "Duration for which preflight OPTIONS requests can be cached by the browser. If a duration suffix is not specified, seconds will be used.",
+      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties",
+      "defaultValue": "30m"
+    },
+    {
+      "name": "app.security.cors.url-pattern",
+      "type": "java.lang.String",
+      "description": "URL path pattern to which the CORS configuration applies.",
+      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties",
+      "defaultValue": "\/**"
+    }
+  ],
+  "hints": [
+    {
+      "name": "app.security.cors.allow-credentials",
+      "values": [
+        { "value": "true", "description": "Enable credentials." },
+        { "value": "false", "description": "Disable credentials." }
+      ]
+    },
+    {
+      "name": "app.security.cors.allow-private-network",
+      "values": [
+        { "value": "true", "description": "Enable private network." },
+        { "value": "false", "description": "Disable private network." }
+      ]
+    },
+    {
+      "name": "app.security.cors.allowed-headers",
+      "values": [
+        { "value": "*" , "description": "Allow all." },
+        { "value": "Authorization" },
+        { "value": "Content-Type" },
+        { "value": "Accept" },
+        { "value": "Origin" },
+        { "value": "X-Requested-With" },
+        { "value": "Access-Control-Request-Method" },
+        { "value": "Access-Control-Request-Headers" },
+        { "value": "Cache-Control" },
+        { "value": "If-None-Match" }
+      ]
+    },
+    {
+      "name": "app.security.cors.allowed-methods",
+      "values": [
+        { "value": "*" , "description": "Allow all." },
+        { "value": "GET" },
+        { "value": "POST" },
+        { "value": "PUT" },
+        { "value": "DELETE" },
+        { "value": "PATCH" },
+        { "value": "OPTIONS" }
+      ]
+    },
+    {
+      "name": "app.security.cors.allowed-origins",
+      "values": [
+        { "value": "*" , "description": "Allow all." },
+        { "value": "http://localhost:3000" },
+        { "value": "http://localhost:8080" },
+        { "value": "http://localhost:9090" }
+      ]
+    },
+    {
+      "name": "app.security.cors.enabled",
+      "values": [
+        { "value": "true", "description": "Enable Cors config." },
+        { "value": "false", "description": "Disable Cors config." }
+      ]
+    },
+    {
+      "name": "app.security.cors.exposed-headers",
+      "values": [
+        { "value": "*" , "description": "Allow all." },
+        { "value": "Authorization" },
+        { "value": "Content-Type" },
+        { "value": "Location" }
+      ]
+    },
+    {
+      "name": "app.security.cors.max-age",
+      "values": [
+        { "value": "3600s", "description": "Cache preflight requests for 1 hour." },
+        { "value": "1h", "description": "Cache preflight requests for 1 hour." },
+        { "value": "30m", "description": "Cache preflight requests for 30 minutes." },
+        { "value": "0s", "description": "Disable caching of preflight requests." }
+      ]
+    },
+    {
+      "name": "app.security.cors.url-pattern",
+      "values": [
+        { "value": "/**" },
+        { "value": "/api/**" },
+        { "value": "/api/v1/**" },
+        { "value": "/api/v2/**" }
+      ]
+    }
+  ]
+}

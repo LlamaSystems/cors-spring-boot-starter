@@ -114,15 +114,6 @@
       ]
     },
     {
-      "name": "app.security.cors.allowed-origins",
-      "values": [
-        { "value": "*" , "description": "Allow all." },
-        { "value": "http://localhost:3000" },
-        { "value": "http://localhost:8080" },
-        { "value": "http://localhost:9090" }
-      ]
-    },
-    {
       "name": "app.security.cors.enabled",
       "values": [
         { "value": "true", "description": "Enable Cors config." },
@@ -145,15 +136,6 @@
         { "value": "1h", "description": "Cache preflight requests for 1 hour." },
         { "value": "30m", "description": "Cache preflight requests for 30 minutes." },
         { "value": "0s", "description": "Disable caching of preflight requests." }
-      ]
-    },
-    {
-      "name": "app.security.cors.url-pattern",
-      "values": [
-        { "value": "/**" },
-        { "value": "/api/**" },
-        { "value": "/api/v1/**" },
-        { "value": "/api/v2/**" }
       ]
     }
   ]

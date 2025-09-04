@@ -61,5 +61,5 @@ public class CorsProperties {
     /**
      * Duration for which preflight OPTIONS requests can be cached by the browser. If a duration suffix is not specified, seconds will be used.
      */
-    private @NonNull Duration maxAge = Duration.ofMinutes(30);
+    private @NonNull Duration maxAge = Duration.ofSeconds(3600);
 }

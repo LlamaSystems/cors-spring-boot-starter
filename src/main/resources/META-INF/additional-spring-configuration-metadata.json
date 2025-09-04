@@ -61,7 +61,7 @@
       "type": "java.time.Duration",
       "description": "Duration for which preflight OPTIONS requests can be cached by the browser. If a duration suffix is not specified, seconds will be used.",
       "sourceType": "io.github.aliabbosashurov.cors.CorsProperties",
-      "defaultValue": "30m"
+      "defaultValue": "3600s"
     },
     {
       "name": "app.security.cors.url-pattern",
@@ -94,11 +94,16 @@
         { "value": "Content-Type" },
         { "value": "Accept" },
         { "value": "Origin" },
+        { "value": "Cookie" },
+        { "value": "Accept-Language" },
         { "value": "X-Requested-With" },
         { "value": "Access-Control-Request-Method" },
         { "value": "Access-Control-Request-Headers" },
         { "value": "Cache-Control" },
-        { "value": "If-None-Match" }
+        { "value": "If-None-Match" },
+        { "value": "X-CSRF-Token" },
+        { "value": "X-Forwarded-For" },
+        { "value": "X-Forwarded-Proto" }
       ]
     },
     {
@@ -110,7 +115,10 @@
         { "value": "PUT" },
         { "value": "DELETE" },
         { "value": "PATCH" },
-        { "value": "OPTIONS" }
+        { "value": "OPTIONS" },
+        { "value": "HEAD" },
+        { "value": "TRACE" },
+        { "value": "CONNECT" }
       ]
     },
     {
@@ -126,7 +134,9 @@
         { "value": "*" , "description": "Allow all." },
         { "value": "Authorization" },
         { "value": "Content-Type" },
-        { "value": "Location" }
+        { "value": "Location" },
+        { "value": "Set-Cookie" },
+        { "value": "ETag" }
       ]
     },
     {

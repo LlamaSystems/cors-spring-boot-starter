@@ -10,8 +10,9 @@ import java.time.Duration;
 import java.util.List;
 
 /**
+ * Configuration properties for Cross-Origin Resource Sharing.
+ *
  * @author Aliabbos Ashurov
- * @since 2025-09-04
  */
 @Getter
 @Setter

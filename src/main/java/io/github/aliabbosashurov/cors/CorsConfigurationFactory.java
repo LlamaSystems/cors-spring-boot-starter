@@ -6,12 +6,21 @@ import org.jspecify.annotations.NonNull;
 import org.springframework.web.cors.CorsConfiguration;
 
 /**
+ * Factory class for creating {@link CorsConfiguration} instances from {@link CorsProperties}.¬
+ * <p>
+ * All methods are static and the class cannot be instantiated.
+ *
  * @author Aliabbos Ashurov
- * @since 2025-09-04
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public final class CorsConfigurationFactory {
 
+    /**
+     * Builds a {@link CorsConfiguration} instance based on the provided {@link CorsProperties}.
+     *
+     * @param props the CORS properties to use for configuration
+     * @return a fully configured {@link CorsConfiguration} instance
+     */
     public static @NonNull CorsConfiguration buildFrom(@NonNull CorsProperties props) {
         final var config = new CorsConfiguration();
         config.setAllowedHeaders(props.getAllowedHeaders());

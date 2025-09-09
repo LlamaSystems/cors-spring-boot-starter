@@ -15,8 +15,11 @@ import org.springframework.web.cors.CorsConfigurationSource;
 import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 
 /**
+ * Auto-configuration for enabling Cross-Origin Resource Sharing (CORS)
+ * <p>
+ * Logging of enabled CORS settings is performed at startup.
+ *
  * @author Aliabbos Ashurov
- * @since 2025-09-04
  */
 @Slf4j
 @AutoConfiguration(after = SecurityAutoConfiguration.class)
@@ -27,6 +30,12 @@ public class CorsAutoConfiguration {
 
     private final @NonNull CorsProperties corsProperties;
 
+    /**
+     * Provides a {@link CorsConfigurationSource} bean based on {@link CorsProperties}.
+     * This bean is only created if CORS is enabled via properties.
+     *
+     * @return the configured {@link CorsConfigurationSource}
+     */
     @Bean
     @ConditionalOnProperty(prefix = "app.security.cors", name = "enabled", havingValue = "true", matchIfMissing = true)
     public @NonNull CorsConfigurationSource corsConfigurationSource() {

@@ -1,4 +1,12 @@
 {
+  "groups": [
+    {
+      "name": "app.security.cors",
+      "type": "io.github.aliabbosashurov.cors.CorsProperties",
+      "description": "Configuration properties for Cross-Origin Resource Sharing.",
+      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties"
+    }
+  ],
   "properties": [
     {
       "name": "app.security.cors.allow-credentials",

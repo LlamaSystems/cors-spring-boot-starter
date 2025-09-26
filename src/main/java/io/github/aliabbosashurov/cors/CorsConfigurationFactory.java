@@ -2,26 +2,22 @@ package io.github.aliabbosashurov.cors;
 
 import lombok.AccessLevel;
 import lombok.NoArgsConstructor;
-import org.jspecify.annotations.NonNull;
 import org.springframework.web.cors.CorsConfiguration;
 
-/**
- * Factory class for creating {@link CorsConfiguration} instances from {@link CorsProperties}.¬
- * <p>
- * All methods are static and the class cannot be instantiated.
- *
- * @author Aliabbos Ashurov
- */
+/// Factory class for creating [CorsConfiguration] instances from [CorsProperties].¬
+///
+/// All methods are static and the class cannot be instantiated.
+///
+/// @author Aliabbos Ashurov
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public final class CorsConfigurationFactory {
 
-    /**
-     * Builds a {@link CorsConfiguration} instance based on the provided {@link CorsProperties}.
-     *
-     * @param props the CORS properties to use for configuration
-     * @return a fully configured {@link CorsConfiguration} instance
-     */
-    public static @NonNull CorsConfiguration buildFrom(@NonNull CorsProperties props) {
+    /// Builds a [CorsConfiguration] instance based on the provided [CorsProperties].
+    ///
+    /// @param props the CORS properties to use for configuration
+    ///
+    /// @return a fully configured [CorsConfiguration] instance
+    public static CorsConfiguration buildFrom(CorsProperties props) {
         final var config = new CorsConfiguration();
         config.setAllowedHeaders(props.getAllowedHeaders());
         config.setAllowedOrigins(props.getAllowedOrigins());

@@ -1,8 +1,7 @@
 package io.github.aliabbosashurov.cors;
 
-import lombok.Getter;
-import lombok.Setter;
 import org.springframework.boot.context.properties.ConfigurationProperties;
+import org.springframework.boot.context.properties.bind.DefaultValue;
 
 import java.time.Duration;
 import java.util.List;
@@ -10,35 +9,42 @@ import java.util.List;
 /// Configuration properties for Cross-Origin Resource Sharing.
 ///
 /// @author Aliabbos Ashurov
-@Getter
-@Setter
 @ConfigurationProperties(prefix = "app.security.cors")
-public class CorsProperties {
+public record CorsProperties(
 
-    /// Configuration properties for Cross-Origin Resource Sharing settings.
-    private Boolean enabled = true;
+        /// Whether CORS configuration is enabled. Default is true.
+        @DefaultValue("true")
+        boolean enabled,
 
-    /// Headers clients are allowed to send in cross-origin requests.
-    private List<String> allowedHeaders = List.of("Authorization", "Content-Type", "Accept");
+        /// Headers clients are allowed to send in cross-origin requests.
+        /// Default is "Authorization,Content-Type,Accept".
+        @DefaultValue("Authorization,Content-Type,Accept")
+        List<String> allowedHeaders,
 
-    /// List of allowed origins for CORS requests.
-    private List<String> allowedOrigins;
+        /// List of allowed origins for CORS requests. No default (must be configured if needed).
+        List<String> allowedOrigins,
 
-    /// HTTP methods permitted for CORS requests.
-    private List<String> allowedMethods = List.of("GET", "POST", "PUT", "DELETE");
+        /// HTTP methods permitted for CORS requests. Default is GET, POST, PUT, DELETE.
+        @DefaultValue("GET,POST,PUT,DELETE")
+        List<String> allowedMethods,
 
-    /// Headers the browser is allowed to read from cross-origin responses.
-    private List<String> exposedHeaders;
+        /// Headers the browser is allowed to read from cross-origin responses. No default.
+        List<String> exposedHeaders,
 
-    /// URL path pattern to which the CORS configuration applies.
-    private String urlPattern = "/**";
+        /// URL path pattern to which the CORS configuration applies. Default is /**.
+        @DefaultValue("/**")
+        String urlPattern,
 
-    /// Whether requests from private networks are allowed (for PNA preflight).
-    private Boolean allowPrivateNetwork = false;
+        /// Whether requests from private networks are allowed (for PNA preflight). Default is false.
+        @DefaultValue("false")
+        boolean allowPrivateNetwork,
 
-    /// Whether CORS requests can include credentials like cookies or HTTP authentication.
-    private Boolean allowCredentials = false;
+        /// Whether CORS requests can include credentials like cookies or HTTP authentication. Default is false.
+        @DefaultValue("false")
+        boolean allowCredentials,
 
-    /// Duration for which preflight OPTIONS requests can be cached by the browser.
-    private Duration maxAge = Duration.ofSeconds(3600);
-}
+        /// Duration for which preflight OPTIONS requests can be cached by the browser.
+        /// Default is 3600 seconds (1 hour).
+        @DefaultValue("3600s")
+        Duration maxAge
+) {}

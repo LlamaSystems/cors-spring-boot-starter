@@ -1,4 +1,4 @@
-package io.github.aliabbosashurov.cors;
+package io.github.llamasystems.cors;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
 import org.springframework.boot.context.properties.bind.DefaultValue;

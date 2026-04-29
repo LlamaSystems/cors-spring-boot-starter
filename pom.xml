@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>io.github.aliabbosashurov</groupId>
+    <groupId>io.github.llamasystems</groupId>
     <artifactId>cors-spring-boot-starter</artifactId>
     <version>2.0.0</version>
 
@@ -14,7 +14,7 @@
         for Spring Boot applications. It simplifies managing allowed origins,
         methods, and headers via application properties.
     </description>
-    <url>https://github.com/aliabbosashurov/cors-spring-boot-starter</url>
+    <url>https://github.com/llamasystems/cors-spring-boot-starter</url>
 
     <licenses>
         <license>
@@ -27,20 +27,20 @@
         <developer>
             <id>aliabbos</id>
             <name>Aliabbos Ashurov</name>
-            <url>https://github.com/aliabbosashurov</url>
+            <url>https://github.com/llamasystems</url>
         </developer>
     </developers>
 
     <scm>
-        <connection>scm:git:git://github.com/aliabbosashurov/cors-spring-boot-starter.git</connection>
-        <developerConnection>scm:git:ssh://github.com/aliabbosashurov/cors-spring-boot-starter.git</developerConnection>
-        <url>https://github.com/aliabbosashurov/cors-spring-boot-starter</url>
+        <connection>scm:git:git://github.com/llamasystems/cors-spring-boot-starter.git</connection>
+        <developerConnection>scm:git:ssh://github.com/llamasystems/cors-spring-boot-starter.git</developerConnection>
+        <url>https://github.com/llamasystems/cors-spring-boot-starter</url>
     </scm>
 
     <properties>
         <java.version>25</java.version>
-        <spring.version>7.0.3</spring.version>
-        <spring-boot.version>4.0.1</spring-boot.version>
+        <spring.version>7.0.7</spring.version>
+        <spring-boot.version>4.0.6</spring-boot.version>
         <slf4j.version>2.0.17</slf4j.version>
         <jspecify.version>1.0.0</jspecify.version>
         <maven.compiler.release>${java.version}</maven.compiler.release>
@@ -85,7 +85,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.13.0</version>
+                <version>3.15.0</version>
                 <configuration>
                     <release>${java.version}</release>
                     <annotationProcessorPaths>
@@ -105,7 +105,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-jar-plugin</artifactId>
-                <version>3.4.2</version>
+                <version>3.5.0</version>
                 <configuration>
                     <archive>
                         <manifest>
@@ -119,7 +119,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-source-plugin</artifactId>
-                <version>3.3.1</version>
+                <version>3.4.0</version>
                 <executions>
                     <execution>
                         <id>attach-sources</id>
@@ -134,7 +134,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-javadoc-plugin</artifactId>
-                <version>3.11.3</version>
+                <version>3.12.0</version>
                 <executions>
                     <execution>
                         <id>attach-javadocs</id>
@@ -165,7 +165,7 @@
             <plugin>
                 <groupId>org.sonatype.central</groupId>
                 <artifactId>central-publishing-maven-plugin</artifactId>
-                <version>0.8.0</version>
+                <version>0.10.0</version>
                 <extensions>true</extensions>
                 <configuration>
                     <publishingServerId>central</publishingServerId>

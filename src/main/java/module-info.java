@@ -1,4 +1,4 @@
-module io.github.aliabbosashurov.cors {
+module io.github.llamasystems.cors {
     requires org.jspecify;
     requires spring.boot.autoconfigure;
     requires spring.boot;
@@ -8,6 +8,6 @@ module io.github.aliabbosashurov.cors {
 
     requires org.slf4j;
 
-    exports io.github.aliabbosashurov.cors;
-    exports io.github.aliabbosashurov.cors.autoconfigure;
+    exports io.github.llamasystems.cors;
+    exports io.github.llamasystems.cors.autoconfigure;
 }

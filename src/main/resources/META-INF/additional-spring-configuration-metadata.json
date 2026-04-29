@@ -2,9 +2,9 @@
   "groups": [
     {
       "name": "app.security.cors",
-      "type": "io.github.aliabbosashurov.cors.CorsProperties",
+      "type": "io.github.llamasystems.cors.CorsProperties",
       "description": "Configuration properties for Cross-Origin Resource Sharing.",
-      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties"
+      "sourceType": "io.github.llamasystems.cors.CorsProperties"
     }
   ],
   "properties": [
@@ -12,21 +12,21 @@
       "name": "app.security.cors.allow-credentials",
       "type": "java.lang.Boolean",
       "description": "Whether CORS requests can include credentials like cookies or HTTP authentication.",
-      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties",
+      "sourceType": "io.github.llamasystems.cors.CorsProperties",
       "defaultValue": false
     },
     {
       "name": "app.security.cors.allow-private-network",
       "type": "java.lang.Boolean",
       "description": "Whether requests from private networks are allowed (for PNA preflight).",
-      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties",
+      "sourceType": "io.github.llamasystems.cors.CorsProperties",
       "defaultValue": false
     },
     {
       "name": "app.security.cors.allowed-headers",
       "type": "java.util.List<java.lang.String>",
       "description": "Headers clients are allowed to send in cross-origin requests.",
-      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties",
+      "sourceType": "io.github.llamasystems.cors.CorsProperties",
       "defaultValue": [
         "Authorization",
         "Content-Type",
@@ -37,7 +37,7 @@
       "name": "app.security.cors.allowed-methods",
       "type": "java.util.List<java.lang.String>",
       "description": "HTTP methods permitted for CORS requests.",
-      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties",
+      "sourceType": "io.github.llamasystems.cors.CorsProperties",
       "defaultValue": [
         "GET",
         "POST",
@@ -49,33 +49,33 @@
       "name": "app.security.cors.allowed-origins",
       "type": "java.util.List<java.lang.String>",
       "description": "List of allowed origins for CORS requests.",
-      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties"
+      "sourceType": "io.github.llamasystems.cors.CorsProperties"
     },
     {
       "name": "app.security.cors.enabled",
       "type": "java.lang.Boolean",
       "description": "Whether CORS configuration is enabled.",
-      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties",
+      "sourceType": "io.github.llamasystems.cors.CorsProperties",
       "defaultValue": true
     },
     {
       "name": "app.security.cors.exposed-headers",
       "type": "java.util.List<java.lang.String>",
       "description": "Headers the browser is allowed to read from cross-origin responses.",
-      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties"
+      "sourceType": "io.github.llamasystems.cors.CorsProperties"
     },
     {
       "name": "app.security.cors.max-age",
       "type": "java.time.Duration",
       "description": "Duration for which preflight OPTIONS requests can be cached by the browser. If a duration suffix is not specified, seconds will be used.",
-      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties",
+      "sourceType": "io.github.llamasystems.cors.CorsProperties",
       "defaultValue": "3600s"
     },
     {
       "name": "app.security.cors.url-pattern",
       "type": "java.lang.String",
       "description": "URL path pattern to which the CORS configuration applies.",
-      "sourceType": "io.github.aliabbosashurov.cors.CorsProperties",
+      "sourceType": "io.github.llamasystems.cors.CorsProperties",
       "defaultValue": "\/**"
     }
   ],

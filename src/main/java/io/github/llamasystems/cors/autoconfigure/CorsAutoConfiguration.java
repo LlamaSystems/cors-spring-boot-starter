@@ -1,7 +1,7 @@
-package io.github.aliabbosashurov.cors.autoconfigure;
+package io.github.llamasystems.cors.autoconfigure;
 
-import io.github.aliabbosashurov.cors.CorsConfigurationFactory;
-import io.github.aliabbosashurov.cors.CorsProperties;
+import io.github.llamasystems.cors.CorsConfigurationFactory;
+import io.github.llamasystems.cors.CorsProperties;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.boot.autoconfigure.AutoConfiguration;
@@ -16,7 +16,7 @@ import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 /// Auto-configuration for enabling Cross-Origin Resource Sharing (CORS)
 ///
 /// - Registers and configures a [`CorsConfigurationSource`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/cors/CorsConfigurationSource.html)
-///   bean based on [io.github.aliabbosashurov.cors.CorsProperties].
+///   bean based on [CorsProperties].
 /// - Activated automatically when:
 ///   ```properties
 ///   app.security.cors.enabled=true
